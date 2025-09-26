@@ -1,0 +1,59 @@
+.category-item {
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.category-img {
+  height: 150px;
+  width: 200px;
+}
+.dish-name {
+  font-size: 20px;
+}
+.available-desc {
+  font-size: 16px;
+  color: green;
+}
+.not-available-desc {
+  font-size: 16px;
+  color: red;
+}
+.category-description-con {
+  width: 50%;
+}
+.add-on-con {
+  background-color: green;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+  width: 100px;
+  padding: 5px;
+}
+.decrese-btn {
+  font-size: 20px;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+.increse-btn {
+  font-size: 20px;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+.quantity {
+  font-size: 20px;
+  color: #ffffff;
+}
+.calories {
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(103, 83, 45);
+}
