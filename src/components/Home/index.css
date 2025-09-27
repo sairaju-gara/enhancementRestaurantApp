@@ -1,0 +1,54 @@
+.restaurant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.restaurant-heading {
+  font-size: 26px;
+}
+.menu-container {
+  list-style-type: none;
+  display: flex;
+  position: sticky;
+}
+.cart-logout-field {
+  display: flex;
+  align-items: center;
+}
+.category-items-container {
+  list-style-type: none;
+}
+.items-count {
+  background-color: rgb(188, 120, 120);
+  border-radius: 50%;
+}
+.logout-btn {
+  color: #ffffff;
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: #4f46e5;
+  font-size: 12px;
+  border: none;
+  margin-left: 20px;
+}
+.failure-view {
+  height: 400px;
+  width: 400px;
+}
+
+.retry-btn {
+  color: #ffffff;
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: #4f46e5;
+  font-size: 12px;
+  border: none;
+  margin-left: 20px;
+}

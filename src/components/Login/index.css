@@ -1,0 +1,50 @@
+.form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+.login-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.input-container {
+  margin-bottom: 10px;
+}
+.username-input-field {
+  height: 30px;
+  width: 300px;
+  border-radius: 5px;
+  border: solid 1px #323f4b;
+  background-color: transparent;
+}
+.password-input-field {
+  height: 30px;
+  width: 300px;
+  border-radius: 5px;
+  border: solid 1px #323f4b;
+  background-color: transparent;
+}
+.login-button {
+  color: #ffffff;
+  height: 30px;
+  width: 300px;
+  border-radius: 5px;
+  background-color: #4f46e5;
+  font-size: 12px;
+  border: none;
+}
+.input-label {
+  font-size: 13px;
+  color: #323f4b;
+  font-family: Roboto;
+  margin-bottom: 10px;
+}
+.error-message {
+  font-size: 12px;
+  color: red;
+}

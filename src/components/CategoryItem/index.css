@@ -57,3 +57,13 @@
   font-weight: 700;
   color: rgb(103, 83, 45);
 }
+.add-cart-btn {
+  color: #ffffff;
+  height: 30px;
+  width: 100px;
+  border-radius: 5px;
+  background-color: #4f46e5;
+  font-size: 12px;
+  border: none;
+  margin-top: 20px;
+}
